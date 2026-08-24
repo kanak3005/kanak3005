@@ -53,7 +53,7 @@ Currently focused on strengthening my backend and full-stack development skills 
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,npm,vite,docker,postman" />
+<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm,vite,docker,postman" />
 
 ---
 
