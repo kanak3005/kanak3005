@@ -45,7 +45,7 @@ Currently focused on strengthening my backend and full-stack development skills 
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,html,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 
 **Backend & Database**
 
