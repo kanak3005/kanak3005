@@ -43,9 +43,12 @@ Full stack and MERN developer who likes real-time apps and problem solving.
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" height="48" alt="Node.js, Express.js" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express.js" title="Express.js" />
+  <img src="./assets/rest-api.svg" width="48" height="48" alt="REST APIs" title="REST APIs" />
+  <img src="./assets/jwt.svg" width="48" height="48" alt="JWT Authentication" title="JWT Authentication" />
   <br/>
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/JWT%20Authentication-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT Authentication" />
+  <sub>Node.js, Express.js, REST APIs, JWT Authentication</sub>
 </p>
 
 <h3 align="center">Database</h3>
@@ -55,7 +58,12 @@ Full stack and MERN developer who likes real-time apps and problem solving.
 
 <h3 align="center">Real-Time</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&amp;logo=webrtc&amp;logoColor=white" alt="WebRTC" /> <img src="https://img.shields.io/badge/WebSockets-2563EB?style=for-the-badge" alt="WebSockets" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/LiveKit-7C3AED?style=for-the-badge" alt="LiveKit" />
+  <img src="./assets/webrtc.svg" width="48" height="48" alt="WebRTC" title="WebRTC" />
+  <img src="./assets/websocket.svg" width="48" height="48" alt="WebSockets" title="WebSockets" />
+  <img src="./assets/socketio.svg" width="48" height="48" alt="Socket.IO" title="Socket.IO" />
+  <img src="./assets/livekit.svg" width="48" height="48" alt="LiveKit" title="LiveKit" />
+  <br/>
+  <sub>WebRTC, WebSockets, Socket.IO, LiveKit</sub>
 </p>
 
 <h3 align="center">Tools &amp; Platforms</h3>
