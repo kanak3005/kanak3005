@@ -1,160 +1,128 @@
-<h1 align="center">Hi there, I'm Kanak 👋</h1>
-
-<h3 align="center">Full Stack Developer (MERN) | Competitive Programmer | B.Tech CSE @ AKGEC</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/kanak-27915531b">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:kanak732080@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/kanak3005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <img src="./assets/developer-drawing.gif" width="720" alt="A cat with a laptop, terminal and code symbols being drawn line by line" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kanak3005&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=2500&amp;pause=1200&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=50&amp;lines=Hey%2C+I%27m+Kanak%21%3BFull+Stack+Developer%3BMERN+Stack+Developer%3BBuilding+Real-Time+Applications%3BTurning+Ideas+Into+Web+Applications%3BAlways+Learning%2C+Always+Building" alt="Hey, I'm Kanak! Full Stack and MERN Stack Developer building real-time applications" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kanak-27915531b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:kanak732080@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/kanak3005"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kanak3005&amp;label=Profile%20views&amp;color=7c3aed&amp;style=flat" alt="Profile views" />
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+## 👋 About Me
 
-- 🎓 B.Tech Computer Science undergraduate (2024 – 2028) at **Ajay Kumar Garg Engineering College, Ghaziabad** — CGPA 8.08
-- 🛠️ Building full-stack web applications with the **MERN stack** — designing responsive, component-driven frontends and RESTful backend APIs
-- 📚 Strong foundation in **Data Structures, Algorithms, and Object-Oriented Programming**
-- ⚡ Currently deepening my backend skills — Node.js, Express.js, and MongoDB
-- 🧩 Actively solving problems on **LeetCode, Codeforces, and CodeChef** — 500+ DSA problems solved
-- 🤝 Member of the **Programming Club, AKGEC** — mentoring peers in DSA and programming
+Full stack and MERN developer who likes real-time apps and problem solving.
 
----
+- 🎓 B.Tech CSE undergraduate at AKGEC, Ghaziabad (2024–2028)
+- 💻 Building full-stack web applications with modern technologies
+- 🚀 Working on projects with MERN, backend systems and real-time communication
+- 🌐 Interested in WebRTC, WebSockets, scalable architecture and AI-powered apps
+- 🧠 Practicing data structures, algorithms and competitive programming
+- ⚡ I enjoy learning new tech and turning ideas into working apps
 
-### 🚀 What I Do
+## 🛠️ Tech Stack
 
-Currently focused on strengthening my backend and full-stack development skills — building complete MERN applications end-to-end, from database schema design to deployment, while continuing to sharpen problem-solving through competitive programming.
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" height="48" alt="C, C++, Java, Python, JavaScript, TypeScript" />
+</p>
 
----
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind" height="48" alt="HTML, CSS, React, Next.js, Redux Toolkit, Tailwind CSS" />
+</p>
 
-### 🛠️ Tech Stack
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" height="48" alt="Node.js, Express.js" />
+  <br/>
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/JWT%20Authentication-000000?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT Authentication" />
+</p>
 
-**Languages**
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="48" alt="MongoDB, MySQL" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js" />
+<h3 align="center">Real-Time</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&amp;logo=webrtc&amp;logoColor=white" alt="WebRTC" /> <img src="https://img.shields.io/badge/WebSockets-2563EB?style=for-the-badge" alt="WebSockets" /> <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white" alt="Socket.IO" /> <img src="https://img.shields.io/badge/LiveKit-7C3AED?style=for-the-badge" alt="LiveKit" />
+</p>
 
-**Frontend**
+<h3 align="center">Tools &amp; Platforms</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postman,vite,npm" height="48" alt="Git, GitHub, VS Code, IntelliJ IDEA, Docker, Postman, Vite, npm" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm,vite,docker,postman" />
-
----
-
-### 📌 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
-
-**[The Last-Minute Life Saver](https://github.com/kanak3005/Last-Minute-Life-Saver/tree/main/submit-ready)**
-<br/>
-Full-stack MERN productivity platform built for the Vibe2Ship hackathon, featuring Gemini AI-powered task prioritization, smart scheduling, habit/goal tracking, calendar export (.ics), and voice input/output with persistent multi-turn chat history. Containerized with Docker for Google Cloud Run deployment.
-<br/>
-`MERN` `Google Gemini AI` `Docker`
-
-</td>
-<td width="50%">
-
-**[Employee Management System](https://github.com/kanak3005/Employee-Management-System)**
-<br/>
-Employee management dashboard in React.js with role-based Admin/Employee views, task assignment, real-time status tracking, and persistent data storage via LocalStorage and Context API.
-<br/>
-`React.js` `Context API` `LocalStorage`
-
+<td colspan="2" align="center">
+<h3><a href="https://github.com/kanak3005/RealTime-Chat-Meeting-Platform">⭐ MeetSphere – Real-Time Chat &amp; Meeting Collaboration Platform</a></h3>
+<p>Video and audio meetings, room-based messaging and meeting collaboration,<br/>built around WebRTC/LiveKit, Socket.IO and a MERN-based architecture.</p>
+<p><img src="https://img.shields.io/badge/React-1a1b27?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Node.js-1a1b27?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-1a1b27?style=flat-square" alt="Express.js" /> <img src="https://img.shields.io/badge/MongoDB-1a1b27?style=flat-square" alt="MongoDB" /> <img src="https://img.shields.io/badge/Socket.IO-1a1b27?style=flat-square" alt="Socket.IO" /> <img src="https://img.shields.io/badge/WebRTC-1a1b27?style=flat-square" alt="WebRTC" /> <img src="https://img.shields.io/badge/LiveKit-1a1b27?style=flat-square" alt="LiveKit" /></p>
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-**Notes Application**
-<br/>
-Responsive notes management app built with React, Vite, and Tailwind CSS, implementing full CRUD operations, dynamic state management, and inline editing with React Hooks.
-<br/>
-`React.js` `Vite` `Tailwind CSS`
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/kanak3005/Backend-Project">⚙️ Vuelo – Video Sharing Platform (Backend)</a></h3>
+<p><b>Backend project.</b> A YouTube-inspired REST API for authentication, video uploads and management, likes and subscriptions. Uses JWT, MongoDB aggregation pipelines and Cloudinary.</p>
+<p><img src="https://img.shields.io/badge/Node.js-1a1b27?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-1a1b27?style=flat-square" alt="Express.js" /> <img src="https://img.shields.io/badge/MongoDB-1a1b27?style=flat-square" alt="MongoDB" /> <img src="https://img.shields.io/badge/Mongoose-1a1b27?style=flat-square" alt="Mongoose" /> <img src="https://img.shields.io/badge/JWT-1a1b27?style=flat-square" alt="JWT" /> <img src="https://img.shields.io/badge/Cloudinary-1a1b27?style=flat-square" alt="Cloudinary" /> <img src="https://img.shields.io/badge/REST%20APIs-1a1b27?style=flat-square" alt="REST APIs" /></p>
 </td>
-<td width="50%">
-
-**[Weather Application](https://github.com/kanak3005/Weather-App)**
-<br/>
-Real-time weather application integrating the OpenWeather API for live data fetching, asynchronous request handling, and dynamic UI rendering.
-<br/>
-`JavaScript` `REST API` `HTML/CSS`
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/kanak3005/Last-Minute-Life-Saver/tree/main/submit-ready">🤖 The Last-Minute Life Saver – AI Productivity Platform</a></h3>
+<p><b>AI + full stack.</b> Gemini-powered task prioritization and smart scheduling, habit and goal tracking, calendar export, voice interaction and persistent chat history. Containerized with Docker for Cloud Run.</p>
+<p><img src="https://img.shields.io/badge/React-1a1b27?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Node.js-1a1b27?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Express.js-1a1b27?style=flat-square" alt="Express.js" /> <img src="https://img.shields.io/badge/MongoDB-1a1b27?style=flat-square" alt="MongoDB" /> <img src="https://img.shields.io/badge/Google%20Gemini%20AI-1a1b27?style=flat-square" alt="Google Gemini AI" /> <img src="https://img.shields.io/badge/Docker-1a1b27?style=flat-square" alt="Docker" /></p>
 </td>
 </tr>
 </table>
 
----
+## 🏆 Competitive Programming
 
-### 🏆 Achievements
+<div align="center">
+<table>
+<tr>
+<td align="center" width="140"><a href="https://leetcode.com/u/Ka_nak/"><img src="./assets/leetcode.svg" width="56" height="56" alt="LeetCode profile" /><br/><b>LeetCode</b></a></td>
+<td align="center" width="140"><a href="https://codeforces.com/profile/Kanak125"><img src="./assets/codeforces.svg" width="56" height="56" alt="Codeforces profile" /><br/><b>Codeforces</b></a></td>
+<td align="center" width="140"><a href="https://www.codechef.com/users/kanak3005"><img src="./assets/codechef.svg" width="56" height="56" alt="CodeChef profile" /><br/><b>CodeChef</b></a></td>
+</tr>
+</table>
+</div>
 
-- 🧠 Solved **500+ Data Structures & Algorithms problems** across LeetCode and Codeforces
-- 🏁 Actively compete in **Div. 1–4 contests on Codeforces** and **weekly contests on LeetCode and CodeChef**
-- 👨‍🏫 **Programming Club Member, AKGEC** — mentor peers in DSA and algorithmic problem-solving, and participate in inter-college coding contests
-
----
-
-### 📚 Education
-
-**B.Tech, Computer Science & Engineering**
-Ajay Kumar Garg Engineering College, Ghaziabad — Aug 2024 to May 2028 — CGPA: 8.08
-
----
-
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=kanak3005&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kanak3005&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=kanak3005&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kanak3005&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kanak3005&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kanak3005&theme=tokyonight&hide_border=true" />
-</p>
+## 🎓 Education
 
----
+**B.Tech – Computer Science &amp; Engineering**<br/>
+Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad<br/>
+2024–2028
 
-### 💭 Developer Philosophy
+## 💭 Developer Philosophy
 
-> I'd rather ship something real and fix it in the open than perfect something no one uses.
+> Build things that solve real problems. Learn continuously. Improve with every commit.
 
----
-
-
-### 💭 Developer Philosophy
-
-> I'd rather ship something real and fix it in the open than perfect something no one uses.
-
----
-
-### 🌐 Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kanak-27915531b">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:kanak732080@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/kanak3005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/kanak-27915531b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:kanak732080@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/kanak3005"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
